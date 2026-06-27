@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Akshath — Portfolio</title>
+  <meta name="description" id="page-desc" content="Student & Creative based in Bengaluru." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo" id="nav-logo">A.</a>
+      <ul class="nav-links" id="nav-links"></ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-inner">
+
+        <div>
+          <p class="hero-eyebrow fade-up" id="hero-eyebrow"></p>
+          <h1 class="hero-title fade-up" id="hero-title"></h1>
+          <p class="hero-bio fade-up" id="hero-bio"></p>
+          <div class="hero-actions fade-up" id="hero-actions"></div>
+        </div>
+
+        <div class="hero-visual fade-up">
+          <div class="avatar-wrap" id="avatar-wrap">
+            <!-- 
+              TO ADD YOUR PHOTO:
+              1. Put your photo in the same folder as index.html
+              2. Replace the line below with:
+                 <img src="YOUR_PHOTO_NAME.jpg" class="avatar-img" alt="Akshath">
+            -->
+            <span class="avatar-initials" id="avatar-initials">A</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div>
+          <p class="section-label">About me</p>
+          <h2 class="section-title">A little about<br><em style="font-style:italic; color:var(--accent)">who I am</em></h2>
+          <div class="section-divider"></div>
+          <p class="about-text" id="about-bio"></p>
+          <p class="about-text" style="font-size:0.9rem;" id="about-location"></p>
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+
+        <div class="about-links" id="about-links"></div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <p class="section-label">Work</p>
+      <h2 class="section-title">Things I've<br><em style="font-style:italic; color:var(--accent)">been building</em></h2>
+      <div class="section-divider"></div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="container">
+      <p class="section-label">Moments</p>
+      <h2 class="section-title">Life in<br><em style="font-style:italic; color:var(--accent)">frames</em></h2>
+      <div class="section-divider"></div>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">Let's<br><em style="font-style:italic; color:var(--accent)">connect</em></h2>
+        <div class="section-divider"></div>
+        <p class="contact-text">Whether it's a collab, a project, or just a conversation — I'm always open. Find me on any of these:</p>
+        <div class="contact-links" id="contact-links"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <span id="footer-name"></span>
+      <span id="footer-note"></span>
+    </div>
+  </footer>
+
+  <!-- Load config first, then the app logic -->
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
